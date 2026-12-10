@@ -43,4 +43,4 @@ MIT - Free for educational and non-commercial use
 
 ## Contact
 For questions or contributions: hello@soilhealth.org
-author - surendra
+author - surendraa
